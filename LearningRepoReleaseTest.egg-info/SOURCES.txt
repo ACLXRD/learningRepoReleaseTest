@@ -1,0 +1,7 @@
+README.md
+setup.py
+LearningRepoReleaseTest/__init__.py
+LearningRepoReleaseTest.egg-info/PKG-INFO
+LearningRepoReleaseTest.egg-info/SOURCES.txt
+LearningRepoReleaseTest.egg-info/dependency_links.txt
+LearningRepoReleaseTest.egg-info/top_level.txt
